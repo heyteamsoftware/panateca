@@ -26,7 +26,7 @@
   <link rel="preload" href="assets/fonts/CormorantGaramond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Montserrat.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/fonts.css?v=1">
-  <link rel="stylesheet" href="assets/css/panateca.css?v=3">
+  <link rel="stylesheet" href="assets/css/panateca.css?v=4">
   <script src="assets/js/main.js?v=1" defer></script>
   <script type="module" src="assets/js/plano3d.js?v=1"></script>
 </head>
@@ -64,9 +64,9 @@
       <span class="sr">Abrir menú</span><span class="top__burger" aria-hidden="true"></span>
     </button>
     <nav class="top__nav" id="menu" aria-label="Secciones" data-menu>
-      <a href="#historia">Historia</a>
-      <a href="#manos">Ciclos</a>
-      <a href="#camino">Cómo se hizo</a>
+      <a href="historia.html">Historia</a>
+      <a href="inclusion.html">Inclusión</a>
+      <a href="como-trabajamos.html">Cómo trabajamos</a>
       <a href="#espacio">El espacio</a>
       <a href="#obrador">Obrador</a>
       <a href="#hoy">Hoy</a>
@@ -117,32 +117,37 @@
         </header>
         <div class="historia__grid">
           <div class="historia__txt reveal">
-            <p class="capitular">Hay proyectos que nacen de una necesidad. Otros, de una oportunidad. Y algunos nacen de una pregunta que, con el tiempo, acaba cambiando la manera de hacer las cosas.</p>
-            <p>Panateca nace de una idea de <strong>Agar García Hernández</strong>, directora del CIFP Tony Gallardo, y de su manera de mirar el centro, al equipo y, sobre todo, al alumnado. Junto a <strong>Samuel Neris</strong>, jefe de estudios y coordinador de la Formación Profesional Básica, decidieron darle la vuelta a un espacio y a una forma de entender la educación.</p>
-            <p>Una idea que fue envolviendo a quienes estaban cerca. Primero al equipo. Después a las familias profesionales. Y finalmente a toda una comunidad educativa que descubrió que aquello podía convertirse en algo mucho más grande.</p>
+            <p class="capitular">Panateca nace de una idea de Agar García Hernández, directora del CIFP Tony Gallardo, y de una manera de mirar el centro, al equipo y, sobre todo, al alumnado, buscando siempre nuevas posibilidades.</p>
+            <p>Lo que comenzó como una idea fue envolviendo poco a poco a quienes estaban cerca. Primero al equipo directivo, después a las familias profesionales y, finalmente, a toda una comunidad educativa que descubrió que aquello podía convertirse en algo mucho más grande.</p>
+            <p><a class="btn" href="historia.html">Leer la historia completa <svg class="ico" aria-hidden="true"><use href="#i-flecha"/></svg></a></p>
           </div>
           <blockquote class="cita reveal">
-            <p>La verdadera innovación no se mide en cifras ni en metodologías. Se mide en la forma en que decidimos <em>mirar</em>.</p>
-            <footer>Mirar con otros ojos · manifiesto de Panateca</footer>
+            <p>Habla de lo que sucede cuando alguien decide mirar a los demás <em>por lo que pueden llegar a ser</em>.</p>
+            <footer>El cambio de mirada</footer>
           </blockquote>
         </div>
 
         <div class="pilares">
           <article class="pilar reveal">
-            <svg class="ico ico--xl" aria-hidden="true"><use href="#i-taza"/></svg>
-            <h3>Un espacio de aprendizaje</h3>
-            <p>Una panadería-cafetería real dentro del centro, donde el alumnado aprende haciendo y el currículo sale del aula: escandallos, fermentaciones, cartas, protocolos.</p>
+            <svg class="ico ico--xl" aria-hidden="true"><use href="#i-brujula"/></svg>
+            <h3>Más oportunidades formativas</h3>
+            <p>El Grado Básico de Actividades de Panadería y Pastelería y la especialidad de Operaciones Básicas de Restauración y Bar del IFC+21.</p>
           </article>
           <article class="pilar reveal">
             <svg class="ico ico--xl" aria-hidden="true"><use href="#i-manos"/></svg>
-            <h3>Un proyecto de inclusión</h3>
-            <p>El alumnado del IFC+21 no participa para ser ayudado: participa para demostrar su profesionalidad, atender a la clientela y recordar que la discapacidad no limita el talento.</p>
+            <h3>Un entorno real e inclusivo</h3>
+            <p>Un espacio donde aprender significa hacer, compartir, experimentar y participar, con los apoyos que cada persona necesita.</p>
           </article>
           <article class="pilar reveal">
-            <svg class="ico ico--xl" aria-hidden="true"><use href="#i-brujula"/></svg>
-            <h3>Una empresa de verdad</h3>
-            <p>Diseño, producción, gestión y atención al cliente. Cada decisión tiene consecuencias reales sobre el funcionamiento de la cafetería.</p>
+            <svg class="ico ico--xl" aria-hidden="true"><use href="#i-taza"/></svg>
+            <h3>Un servicio para el centro</h3>
+            <p>Una cafetería cercana y accesible dentro del propio centro, atendida por el alumnado que se forma en él.</p>
           </article>
+        </div>
+
+        <div class="puertas reveal">
+          <a href="inclusion.html"><svg class="ico ico--l" aria-hidden="true"><use href="#i-manos"/></svg><b>La inclusión como forma de hacer</b><span>El alumnado del IFC+21, gran protagonista de la actividad diaria.</span></a>
+          <a href="como-trabajamos.html"><svg class="ico ico--l" aria-hidden="true"><use href="#i-trigo"/></svg><b>Nuestra forma de trabajar</b><span>Cómo funciona Panateca a través del currículo.</span></a>
         </div>
       </div>
     </section>
@@ -176,10 +181,24 @@
             <p class="ciclo__niv">Grado Básico</p>
             <p>Estructuras metálicas, soportes, nivelación del mobiliario e instalación del equipamiento: convirtieron el proyecto en un espacio plenamente operativo.</p>
           </article>
+          <article class="ciclo reveal" style="--c:var(--oliva)">
+            <svg class="ico ico--l" aria-hidden="true"><use href="#i-llave"/></svg>
+            <p class="ciclo__fam">Instalación y Mantenimiento</p>
+            <h3>Mantenimiento Electromecánico</h3>
+            <p class="ciclo__niv">Grado Medio</p>
+            <p>Participa en el diseño, la fabricación, la instalación y la puesta a punto de los elementos que dan vida al espacio.</p>
+          </article>
+          <article class="ciclo reveal" style="--c:var(--teja)">
+            <svg class="ico ico--l" aria-hidden="true"><use href="#i-brujula"/></svg>
+            <p class="ciclo__fam">Instalación y Mantenimiento</p>
+            <h3>Mecatrónica Industrial</h3>
+            <p class="ciclo__niv">Grado Superior</p>
+            <p>Suma su conocimiento técnico al diseño, la instalación y la puesta a punto del espacio.</p>
+          </article>
           <article class="ciclo reveal" style="--c:var(--teja)">
             <svg class="ico ico--l" aria-hidden="true"><use href="#i-batidor"/></svg>
             <p class="ciclo__fam">Industrias Alimentarias</p>
-            <h3>Panadería y Pastelería</h3>
+            <h3>Actividades de Panadería y Pastelería</h3>
             <p class="ciclo__niv">Grado Básico · el obrador</p>
             <p>El corazón productivo. Planifican la producción, elaboran masas, controlan la fermentación, hornean y presentan pan, bollería y pastelería. Y calculan costes.</p>
           </article>
@@ -348,7 +367,7 @@
 
         <ol class="dia">
           <li class="reveal"><span class="dia__h">Antes de abrir</span><h3>Se encienden los hornos</h3><p>El obrador planifica la producción del día, elabora y hornea. Almacén recibe la mercancía, controla el stock y abastece a cada equipo.</p></li>
-          <li class="reveal"><span class="dia__h">Se abren las puertas</span><h3>La sala toma el relevo</h3><p>El alumnado del IFC+21 recibe a la clientela, toma las comandas, prepara el café y sirve lo que sale del obrador. También cobra en caja con el programa de gestión.</p></li>
+          <li class="reveal"><span class="dia__h">Se abren las puertas</span><h3>La sala toma el relevo</h3><p>El alumnado del IFC+21 recibe a la clientela, atiende las comandas, prepara el café y sirve lo que sale del obrador.</p></li>
           <li class="reveal"><span class="dia__h">Durante el servicio</span><h3>Apoyos que dan autonomía</h3><p>Integración Social acompaña con secuencias visuales y materiales accesibles. No hacen el trabajo por nadie: dan los apoyos para que cada cual lo haga con éxito.</p></li>
           <li class="reveal"><span class="dia__h">Después</span><h3>Aprender del día</h3><p>Costes, escandallos, consumo de materias primas, sugerencias de la clientela. Una incidencia se convierte en una oportunidad para hacerlo mejor mañana.</p></li>
         </ol>

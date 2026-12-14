@@ -9,7 +9,7 @@ header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
 
 const ALLOWED_HOST = 'cifptonygallardo.sargo-kanyu.ts.net';
-const PATHS   = ['/', '/index.html', '/politica-privacidad.html', '/terminos.html', '/404.html'];
+const PATHS   = ['/', '/index.html', '/historia.html', '/inclusion.html', '/como-trabajamos.html', '/politica-privacidad.html', '/terminos.html', '/404.html'];
 const EVENTS  = ['plano-3d', 'video-agar', 'video-proceso'];
 const DEVICES = ['m', 't', 'd'];
 const MAX_BODY = 600;           // bytes
