@@ -130,6 +130,8 @@ body::before {
   content: ""; position: absolute; inset: -14px; border-radius: 260px 260px 26px 26px;
   background: linear-gradient(135deg, #C99A66, #A9763F 45%, #C99A66); box-shadow: var(--sombra);
 }
+/* en escritorio el vídeo arranca pegado al toldo, sin hueco encima */
+@media (min-width: 861px) { .hero__arco { align-self: start; margin-top: calc(28px - clamp(28px, 5vw, 64px)); } }
 .hero__video { position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 250px 250px 16px 16px; background: var(--lino); }
 .nota {
   position: absolute; left: -46px; bottom: 54px; transform: rotate(-7deg);
