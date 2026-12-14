@@ -1,0 +1,10 @@
+# Datos que genera el servidor (estadísticas, sal diaria, clave del panel): nunca al repo
+web/api/data/*
+!web/api/data/.htaccess
+
+# Material de trabajo
+build/
+*.tgz
+.DS_Store
+Thumbs.db
+desktop.ini

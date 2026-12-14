@@ -1,0 +1,5 @@
+# En /api solo se puede llamar a estos archivos (data/ queda cerrada)
+<FilesMatch "^(?!hit\.php$|stats\.php$|count\.php$).*$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
