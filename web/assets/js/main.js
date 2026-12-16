@@ -127,7 +127,7 @@
   if (consent() === 'yes') pageView();
   // eventos sueltos: vista 3D usada y vídeos reproducidos
   d.addEventListener('panateca:evento', (e) => send({ t: 'event', e: e.detail, d: device() }));
-  $$('.vid video').forEach((v, i) => v.addEventListener('play', () => send({ t: 'event', e: i ? 'video-proceso' : 'video-agar', d: device() }), { once: true }));
+  $$('.vid video').forEach((v) => v.addEventListener('play', () => send({ t: 'event', e: v.dataset.evento, d: device() }), { once: true }));
 
   /* ---------- Contador público y discreto ---------- */
   const visits = $('[data-visits]');

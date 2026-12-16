@@ -532,3 +532,4 @@ p.ysi { font: italic 500 clamp(1.55rem, 1.6vw + 1rem, 2.25rem)/1.25 var(--serif)
   .relato__fotos { gap: 10px; }
   .relato__fotos--2, .materias { grid-template-columns: 1fr; }
 }
+.vid--ancho { grid-column: 1 / -1; width: 100%; max-width: 940px; justify-self: center; }

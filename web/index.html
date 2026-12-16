@@ -26,8 +26,8 @@
   <link rel="preload" href="assets/fonts/CormorantGaramond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Montserrat.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/fonts.css?v=1">
-  <link rel="stylesheet" href="assets/css/panateca.css?v=4">
-  <script src="assets/js/main.js?v=1" defer></script>
+  <link rel="stylesheet" href="assets/css/panateca.css?v=5">
+  <script src="assets/js/main.js?v=2" defer></script>
   <script type="module" src="assets/js/plano3d.js?v=1"></script>
 </head>
 <body>
@@ -479,17 +479,23 @@
           <span class="cab__n">09</span>
           <p class="cab__k">Voces</p>
           <h2 id="voces-t">Contado por quienes <em>lo hicieron</em></h2>
-          <p class="cab__p">Los dos vídeos que se proyectaron en la presentación de Panateca, con subtítulos.</p>
+          <p class="cab__p">El camino de Panateca en imágenes y las voces de quienes lo han hecho posible.</p>
         </header>
         <div class="videos">
+          <figure class="vid vid--ancho reveal">
+            <video controls playsinline preload="none" poster="assets/video/panateca.jpg" data-evento="video-panateca">
+              <source src="assets/video/panateca.mp4" type="video/mp4">
+            </video>
+            <figcaption><b>Panateca</b> · todo lo que hemos construido juntos <span>4:26</span></figcaption>
+          </figure>
           <figure class="vid reveal">
-            <video controls playsinline preload="none" poster="assets/video/agar-panateca.jpg">
+            <video controls playsinline preload="none" poster="assets/video/agar-panateca.jpg" data-evento="video-agar">
               <source src="assets/video/agar-panateca.mp4" type="video/mp4">
             </video>
             <figcaption><b>Agar García Hernández</b> · directora del CIFP Tony Gallardo <span>4:23</span></figcaption>
           </figure>
           <figure class="vid reveal">
-            <video controls playsinline preload="none" poster="assets/video/haridian-panateca.jpg">
+            <video controls playsinline preload="none" poster="assets/video/haridian-panateca.jpg" data-evento="video-proceso">
               <source src="assets/video/haridian-panateca.mp4" type="video/mp4">
             </video>
             <figcaption><b>El proceso</b> · presentado por Haridian Figueroa, con el alumnado y el profesorado <span>9:48</span></figcaption>

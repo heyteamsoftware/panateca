@@ -69,10 +69,10 @@ function table(string $title, array $rows, callable $label, callable $e): string
 <?php if (!$days): ?><p class="muted">Sin datos todavía.</p><?php else: ?>
 <table><tr><th>Día</th><th class="n">Visitas</th><th class="n">Plano 3D</th><th class="n">Vídeos</th></tr>
 <?php foreach (array_slice($days, 0, 30, true) as $day => $x): ?>
-<tr><td><?= $e($day) ?></td><td class="n"><?= (int)($x['views'] ?? 0) ?></td><td class="n"><?= (int)($x['events']['plano-3d'] ?? 0) ?></td><td class="n"><?= (int)(($x['events']['video-agar'] ?? 0) + ($x['events']['video-proceso'] ?? 0)) ?></td></tr>
+<tr><td><?= $e($day) ?></td><td class="n"><?= (int)($x['views'] ?? 0) ?></td><td class="n"><?= (int)($x['events']['plano-3d'] ?? 0) ?></td><td class="n"><?= (int)(($x['events']['video-panateca'] ?? 0) + ($x['events']['video-agar'] ?? 0) + ($x['events']['video-proceso'] ?? 0)) ?></td></tr>
 <?php endforeach; ?></table><?php endif; ?>
 <?= table('De dónde llegan', $sum['refs'], fn($k) => $k, $e) ?>
 <?= table('Dispositivo', $sum['dev'], fn($k) => $devNames[$k] ?? $k, $e) ?>
 <?= table('Páginas', $sum['paths'], fn($k) => $k, $e) ?>
-<?= table('Clics', $sum['events'], fn($k) => ['plano-3d' => 'Cambió de vista en el plano 3D', 'video-agar' => 'Vídeo de Agar', 'video-proceso' => 'Vídeo del proceso'][$k] ?? $k, $e) ?>
+<?= table('Clics', $sum['events'], fn($k) => ['plano-3d' => 'Cambió de vista en el plano 3D', 'video-panateca' => 'Vídeo Panateca', 'video-agar' => 'Vídeo de Agar', 'video-proceso' => 'Vídeo del proceso'][$k] ?? $k, $e) ?>
 </main></body></html>
